@@ -1,5 +1,5 @@
 # About
-This generic workflow applies to the following repositories: [BUFR4](https://github.com/wmo-im/BUFR4), [CCT](https://github.com/wmo-im/CCT), [CF-NetCDF](https://github.com/wmo-im/CF-NetCDF), [GRIB2](https://github.com/wmo-im/GRIB2), [WMCP](https://github.com/wmo-im/WMCP), and [WMDS](https://github.com/wmo-im/wmds). There are 4 actors, 6 stages and it only addresses what should occur while managing issues and branches in GitHub. 
+This generic workflow applies to the following repositories: [BUFR4](https://github.com/wmo-im/BUFR4), [CCT](https://github.com/wmo-im/CCT), [CF-NetCDF](https://github.com/wmo-im/CF-NetCDF), [GRIB2](https://github.com/wmo-im/GRIB2), [WMCP](https://github.com/wmo-im/WMCP), and [WMDS](https://github.com/wmo-im/wmds). There are 4 actors and 6 stages. 
 
 [view workflow online](https://cawemo.com/share/e75d8c42-1d41-44af-bbf7-a757396a0bdf)
 ![GitHub Workflow](https://github.com/wmo-im/wmo-im.github.io/blob/main/images/amendment-workflow-in-github.png)
