@@ -1,6 +1,10 @@
 # About
 This generic workflow applies to the following repositories: [BUFR4](https://github.com/wmo-im/BUFR4), [CCT](https://github.com/wmo-im/CCT), [CF-NetCDF](https://github.com/wmo-im/CF-NetCDF), [GRIB2](https://github.com/wmo-im/GRIB2), [WMCP](https://github.com/wmo-im/WMCP), and [WMDS](https://github.com/wmo-im/wmds). There are 4 actors, 6 stages and it only addresses what should occur while managing issues and branches in GitHub. 
 
+[view workflow online](https://cawemo.com/share/e75d8c42-1d41-44af-bbf7-a757396a0bdf)
+![GitHub Workflow](https://github.com/wmo-im/wmo-im.github.io/blob/main/images/amendment-workflow-in-github.png)
+
+
 ## Actors
 1. **Stakeholder**: This may be an expert who registers the issue, helps validate or in general has a vested interest in the outcome. 
 2. **Team and Facilitator:** Prioritises the issues, develops solutions, validates the results and verifies the amendment report. 
@@ -14,8 +18,5 @@ This generic workflow applies to the following repositories: [BUFR4](https://git
 4. **Validated**: The secretariat verifies that the issue is well documented, merges the issue branch to a consolidated branch for all fast track issues and prepares draft documents for submission. Team may be asked to verify amendment document, but no further work should be done on the branch. *The consolidated branch shall be named "FT-YYYY-#", e.g. "FT-2020-2".* 
 5. **For Approval**: Draft amendments have been submitted and are awaiting final approval. When they are approved, secretariat merges the FT-YYYY-## branch to Master branch, moves the issue to **Done** and publishes to the Manual on Codes and //codes.wmo.int. 
 6. **Publication**: Secretariat deletes issue branches and closes the issues.
-
-[view workflow online](https://cawemo.com/share/e75d8c42-1d41-44af-bbf7-a757396a0bdf)
-![GitHub Workflow](https://github.com/wmo-im/wmo-im.github.io/blob/main/images/fast-track-workflow-with-git.png)
 
 
