@@ -5,7 +5,7 @@ This generic workflow applies to the following repositories: [BUFR4](https://git
 ![GitHub Workflow](https://github.com/wmo-im/wmo-im.github.io/blob/main/images/amendment-workflow-in-github.png)
 
 ## Branch Management
-![With Validation Branch](https://github.com/wmo-im/wmo-im.github.io/blob/main/images/github-branch-management-withValidation.svg) ![Without Validation Branch](https://github.com/wmo-im/wmo-im.github.io/blob/main/images/github-branch-management.svg)
+![Without Validation Branch](https://github.com/wmo-im/wmo-im.github.io/blob/main/images/github-branch-management.svg)![With Validation Branch](https://github.com/wmo-im/wmo-im.github.io/blob/main/images/github-branch-management-withValidation.svg) 
 
 ## Actors
 1. **Stakeholder**: This may be an expert who registers the issue, helps validate or in general has a vested interest in the outcome. 
