@@ -9,10 +9,10 @@ There are two options, with or without a compiled branch for validation.
 ![Without Validation Branch](https://github.com/wmo-im/wmo-im.github.io/blob/main/images/github-branch-management.svg)![With Validation Branch](https://github.com/wmo-im/wmo-im.github.io/blob/main/images/github-branch-management-withValidation.svg) 
 
 ## Actors
-1. **Stakeholder**: This may be an expert who registers the issue, helps validate or in general has a vested interest in the outcome. 
-2. **Team and Facilitator:** Prioritises the issues, develops solutions, validates the results and verifies the amendment report. 
-3. **Team Chair**: Leads the team, assigns facilitators and notifies the Secretariat.
-4. **Secretariat**: Creates branches, develops the amendment report and merges branches into master after amendments are adopted. 
+* **Stakeholder**: This may be an expert who registers the issue, helps validate or in general has a vested interest in the outcome. 
+* **Team and Facilitator:** Prioritises the issues, develops solutions, validates the results and verifies the amendment report. 
+* **Team Chair**: Leads the team, assigns facilitators and notifies the Secretariat.
+* **Secretariat**: Creates branches, develops the amendment report and merges branches into master after amendments are adopted. 
 
 ## Stages
 1. **Submitted**: An issue is registered and added to the project. The team determines if the issue should be worked on. If *no*, then add an explanation and close the issue. If *yes*, the chair assigns team member to facilitate the issue and move to "In Progress". The facilitator "owns" the issue, engages stakeholders as needed and maintains the issue until it is closed by the Secretariat. 
