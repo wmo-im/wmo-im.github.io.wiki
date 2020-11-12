@@ -1,9 +1,10 @@
 The purpose of this wiki is to provide centralised guidance for the Team Members working in the repositories. Visit the [WMO Community Site](https://community.wmo.int/activity-areas/wmo-information-system-wis) for descriptions and to access published resources. 
 
-**Guidance**
+## Guidance
 * [Repository Workflow Guidance](/wmo-im/wmo-im.github.io/wiki/Repository-Workflow-Guidance)
 
-**Resources for Expert and Task Teams**
+## Resources for Expert and Task Teams
+
 Includes links to Repositories, wikis, team communication forums (must be logged in to view) and team's official page. 
 * GitHub members are associated with [Teams](https://github.com/orgs/wmo-im/teams). 
 * Each team can be associated with one-to-many repositories.
