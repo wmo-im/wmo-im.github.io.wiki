@@ -1,1 +1,1 @@
-https://community.wmo.int/wis
+https://community.wmo.int/activity-areas/wis
