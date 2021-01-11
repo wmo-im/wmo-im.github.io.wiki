@@ -18,12 +18,11 @@ MS Teams
 
 \*\*Team Members\*\*
 
-\<table border="1">\<tr>\<td>\</td>\</tr>\</table>  
-\* \[ \] Jörg Klausen (lead TT-WIGOSMD, vice-chair ET-Metadata)
+| Name | Present|
 
-\* \[ \] Jörg Klausen (lead TT-WIGOSMD, vice-chair ET-Metadata)
+| Jörg Klausen (lead TT-WIGOSMD, vice-chair ET-Metadata) | X|
 
-\* \[ \] Tom Kralidis (chair ET-Metadata)  
+| \[ \] Tom Kralidis (chair ET-Metadata)  | |
 
 \*\*Secretariats\*\*
 
