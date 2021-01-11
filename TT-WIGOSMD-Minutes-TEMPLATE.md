@@ -8,7 +8,7 @@
 
 1\.  Start
 
-1.  1\.  COB
+1.  COB
 
 \## Location
 
@@ -18,17 +18,11 @@ MS Teams
 
 \*\*Team Members\*\*
 
-| Name | Present|
+<table><tbody><tr><td><strong>Name</strong></td><td><strong>Present</strong></td></tr><tr><td>Dr Jörg Klausen (lead TT-WIGOSMD, vice-chair ET-Metadata)</td><td>&nbsp;</td></tr><tr><td>Tom Kralidis (chair ET-Metadata) &nbsp;</td><td>&nbsp;</td></tr><tr><td>Dr Gao Chen (USA)</td><td>&nbsp;</td></tr><tr><td>Mr Rainer Maerz (Germany)</td><td>&nbsp;</td></tr><tr><td>Ms Ying Want (China)</td><td>&nbsp;</td></tr></tbody></table>
 
-| Jörg Klausen (lead TT-WIGOSMD, vice-chair ET-Metadata) | X|
+\*\*WMO Secretariats\*\*
 
-| \[ \] Tom Kralidis (chair ET-Metadata)  | |
-
-\*\*Secretariats\*\*
-
-\* \[ \] Enrico Fucile (WMO)  
-\* \[ \] Anna Milan (WMO)  
-\* \[ \] Xiaoxia Chen (WMO)
+<table><tbody><tr><td><strong>Name</strong></td><td><strong>Present</strong></td></tr><tr><td>Enrico Fucile</td><td>&nbsp;</td></tr><tr><td>Anna Milan &nbsp;</td><td>&nbsp;</td></tr><tr><td>Xiaoxia Chen</td><td>&nbsp;</td></tr><tr><td>Igor Zahumensky</td><td>&nbsp;</td></tr><tr><td>Tomasso Abrate</td><td>&nbsp;</td></tr><tr><td>Champika Gallage</td><td>&nbsp;</td></tr><tr><td>Dominique Berod</td><td>&nbsp;</td></tr><tr><td>Rodica Nitu</td><td>&nbsp;</td></tr><tr><td>&nbsp;</td><td>&nbsp;</td></tr></tbody></table>
 
 \*\*Guests\*\*  
 \* guest1  
