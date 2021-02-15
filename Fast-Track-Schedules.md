@@ -11,7 +11,7 @@ Overview of the intended schedule for the second Fast Track of 2021. Note, the d
 ## FT2021-1
 * **Feb 11** - submit amendments for endorsement and review
    *  _2-month window for FoC review_
-* **March 15** - final FOC approval 
+* **April 15** - final FOC approval 
    * _2-month window for final WMO adoption and publication_
 * **June 15** - operational date (we are planning on releasing the machine-readable codes earlier)
 
