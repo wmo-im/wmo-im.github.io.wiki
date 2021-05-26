@@ -1,12 +1,12 @@
 This generic workflow is designed for supporting amendments and applies to the following repositories: [BUFR4](https://github.com/wmo-im/BUFR4), [CCT](https://github.com/wmo-im/CCT), [CF-NetCDF](https://github.com/wmo-im/CF-NetCDF), [GRIB2](https://github.com/wmo-im/GRIB2),  and [WMDS](https://github.com/wmo-im/wmds). There are 4 actors and 6 stages. 
 
 [view workflow online](https://cawemo.com/share/e75d8c42-1d41-44af-bbf7-a757396a0bdf)
+
 ![GitHub Workflow](https://github.com/wmo-im/wmo-im.github.io/blob/main/images/amendment-workflow-in-github.png)
 
 ## Branch Management
-There are two options, with or without a compiled branch for validation.
 
-![Without Validation Branch](https://github.com/wmo-im/wmo-im.github.io/blob/main/images/github-branch-management.svg)!
+![](https://github.com/wmo-im/wmo-im.github.io/blob/main/images/github-branch-management.svg)
 
 ## Actors
 * **Stakeholder**: This may be an expert who registers the issue, helps validate or in general has a vested interest in the outcome. 
