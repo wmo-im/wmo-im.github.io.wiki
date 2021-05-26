@@ -2,7 +2,7 @@ This generic workflow is designed for supporting amendments and applies to the f
 
 [view workflow online](https://cawemo.com/share/e75d8c42-1d41-44af-bbf7-a757396a0bdf)
 
-![GitHub Workflow](https://github.com/wmo-im/wmo-im.github.io/blob/main/images/amendment-workflow-in-github.png)
+![GitHub Workflow](https://github.com/wmo-im/wmo-im.github.io/blob/main/images/amendment-workflow-in-github.svg)
 
 ## Branch Management
 
