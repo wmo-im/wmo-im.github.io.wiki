@@ -6,7 +6,7 @@ This generic workflow is designed for supporting amendments and applies to the f
 ## Branch Management
 There are two options, with or without a compiled branch for validation.
 
-![Without Validation Branch](https://github.com/wmo-im/wmo-im.github.io/blob/main/images/github-branch-management.svg)![With Validation Branch](https://github.com/wmo-im/wmo-im.github.io/blob/main/images/github-branch-management-withValidation.svg) 
+![Without Validation Branch](https://github.com/wmo-im/wmo-im.github.io/blob/main/images/github-branch-management.svg)!
 
 ## Actors
 * **Stakeholder**: This may be an expert who registers the issue, helps validate or in general has a vested interest in the outcome. 
