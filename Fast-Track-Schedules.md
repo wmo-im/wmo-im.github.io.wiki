@@ -2,8 +2,8 @@
 
 _specific dates may change_
 
-*   **June 24** - Validate and finalise all proposals
-    *   _3-week window to prepare amendments_
+*   **June 17** - Validate and finalise all proposals
+    *   _4-week window to prepare amendments_
 *   **July 15** - submit amendments for endorsement and review
     *   _2-month window for FoC review_
 *   **Sept 15** - final FOC approval
