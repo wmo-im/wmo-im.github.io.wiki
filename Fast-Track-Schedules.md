@@ -1,3 +1,17 @@
+## FT2023-1
+
+Overview of the intended schedule for the first Fast Track of 2022. Note, the dates may change.
+
+*   **Jan 15** - Finalize all proposals
+    *   Validate and document (in issues) all proposals
+    *   _2-week window to prepare amendments_
+*   **Feb 1** - National Focal Point (NFP) review
+    *   submit amendments for endorsement and review
+    *   _2-month window for National Focal Point (NFP) review_
+*   **April 1** - WMO Adoption Procedure
+    *   _1.5-month window for final WMO adoption and publication_
+*   **May 15** - operational date (we are planning on releasing the machine-readable codes earlier)
+
 ## FT2022-2
 
 _specific dates may change_
