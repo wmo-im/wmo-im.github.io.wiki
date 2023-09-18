@@ -15,13 +15,12 @@ Overview of the intended schedule for the first fast-track of 2024. Note, the da
 ## FT2023-2
 Overview of the intended schedule for the second fast track of 2023. Note, the dates may change.
 
-*   **July 1** - Validate and finalise all proposals
+*   **July 30** ~1~ - Validate and finalise all proposals
     *   _2-week window to prepare amendments_
-*   **July 15** - submit amendments for endorsement and review
+*   **~July 15~ **August 30** - submit amendments for endorsement and review
     *   _2-month window for FP review_
-*   **Sept 15** - final FP approval
-    *   _1.5-month window for final WMO adoption and publication_
-*   **Nov 1** - operational date (we are planning on releasing the machine-readable codes earlier)
+*   ~Sept 15~ **October 30** - final FP approval
+*   **Nov 15** ~1~ - operational date (we are planning on releasing the machine-readable codes earlier)
 
 ## FT2023-1
 
