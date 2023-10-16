@@ -2,7 +2,7 @@
 
 Overview of the intended schedule for the first fast-track of 2024. Note, the dates may change.
 
-*   **15 Dec - Complete validations of proposals
+*   **15 Dec** - Complete validations of proposals
 *   **15 Jan** - Finalize all proposals
     *   Validate and document (in issues) all proposals
     *   _2-week window to prepare amendments_
