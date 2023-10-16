@@ -2,15 +2,16 @@
 
 Overview of the intended schedule for the first fast-track of 2024. Note, the dates may change.
 
-*   **Jan 15** - Finalize all proposals
+*   **15 Dec - Complete validations of proposals
+*   **15 Jan** - Finalize all proposals
     *   Validate and document (in issues) all proposals
     *   _2-week window to prepare amendments_
-*   **Feb 1** - National Focal Point (NFP) review
+*   **1 Feb** - National Focal Point (NFP) review
     *   submit amendments for endorsement and review
     *   _2-month window for National Focal Point (NFP) review_
-*   **April 1** - WMO Adoption Procedure
+*   **1 April ** - WMO Adoption Procedure
     *   _1.5-month window for final WMO adoption and publication_
-*   **May 15** - operational date (we are planning on releasing the machine-readable codes earlier)
+*   **15 May ** - operational date (we are planning on releasing the machine-readable codes earlier)
 
 ## FT2023-2
 Overview of the intended schedule for the second fast track of 2023. Note, the dates may change.
