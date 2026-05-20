@@ -1,4 +1,4 @@
-Go to the WMO Community website for more information about the [amendment processes](https://community.wmo.int/amendment-processes-wis-manuals-and-guides).
+Go to the WMO Community website for more information about the [amendment processes](https://community.wmo.int/site/knowledge-hub/programmes-and-initiatives/wmo-information-system-wis/wis-10-overview/amendment-procedures-wis-publications).
 
 ## FT2025-1
 
